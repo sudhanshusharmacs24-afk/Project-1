@@ -1,0 +1,11 @@
+.env
+backend/.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+node_modules/
+*.log
+.sixth/
+.sixth/preview-server.out.log
+.sixth/preview-server.err.log
